@@ -50,7 +50,9 @@ class LinkedQueue:
         """Lấy và trả về giá trị ở đầu hàng trong O(1). Hàng rỗng báo IndexError("hàng đợi rỗng")
         (gọi self.peek() hoặc chép dòng raise trong peek() đều được)."""
         # HOAN_THIEN
-    
+        if self.head is None:
+            raise IndexError("hang doi rong")
+        return self.head
         
 
     def size(self):
