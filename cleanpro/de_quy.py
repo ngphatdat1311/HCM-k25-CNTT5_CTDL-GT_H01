@@ -26,4 +26,3 @@ def la_doi_xung(ma):
     return la_doi_xung(ma[1:-1])
 
 
-print(la_doi_xung("acca"))
